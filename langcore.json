@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "name": {
+    "zh-CN": "Laimu Live2D 角色包",
+    "zh-TW": "Laimu Live2D 角色包",
+    "en": "Laimu Live2D Character Pack",
+    "ja": "Laimu Live2D キャラクターパック",
+    "ko": "Laimu Live2D 캐릭터 팩"
+  },
+  "description": "40-part native RGBA Live2D character pack for Laimu, ready to load in LangCore Live2D Studio via ?pkg=SMarioMan/laimu-live2d-pkg.",
+  "author": "SMarioMan (Reference illustration & design by yenkoes)",
+  "license": "Personal / Non-Commercial (original character design by yenkoes)",
+  "characters": [
+    {
+      "id": "laimu",
+      "pack": "characters/laimu/pack.json"
+    }
+  ]
+}

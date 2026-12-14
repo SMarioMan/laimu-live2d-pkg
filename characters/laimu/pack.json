@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "laimu",
+  "creator": {
+    "name": "yenkoes (Reference Design)",
+    "url": "https://github.com/Misakago/langcore-live2d-studio"
+  },
+  "order": 20,
+  "accent": "#8CB84A",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.1,
+      "offsetY": 6
+    }
+  },
+  "license": "User-supplied reference (personal local pack)",
+  "i18n": {
+    "zh-CN": {
+      "name": "Laimu",
+      "studioTitle": "Laimu Studio",
+      "tagline": "青柠雪貂 · 40 件原生图层",
+      "featureHint": "白绿雪貂耳与蓬松长尾、呆毛与侧发物理摆动，支持眨眼、AIUEO口型同步与星星眼",
+      "keywords": "Laimu laimu ferret lime 青柠 雪貂 vtuber switch character"
+    },
+    "zh-TW": {
+      "name": "Laimu",
+      "studioTitle": "Laimu Studio",
+      "tagline": "青檸雪貂 · 40 件原生圖層",
+      "featureHint": "白綠雪貂耳與蓬鬆長尾、呆毛與側髮物理擺動，支援眨眼、AIUEO口型同步與星星眼",
+      "keywords": "Laimu laimu ferret lime 青檸 雪貂 vtuber switch character"
+    },
+    "en": {
+      "name": "Laimu",
+      "studioTitle": "Laimu Studio",
+      "tagline": "Lime Ferret · 40 Native RGBA Parts",
+      "featureHint": "Fluffy ferret tail, bouncy ears & ahoge, layered hair physics, blinking, AIUEO lip sync and starry eyes",
+      "keywords": "Laimu laimu ferret lime vtuber switch character"
+    },
+    "ja": {
+      "name": "Laimu",
+      "studioTitle": "Laimu Studio",
+      "tagline": "ライムフェレット · 40パーツ",
+      "featureHint": "ふわふわ尻尾と獣耳、アホ毛・サイド髪の揺れ、まばたき・AIUEOリップシンク・星目に対応",
+      "keywords": "Laimu laimu フェレット ライム vtuber switch character"
+    },
+    "ko": {
+      "name": "Laimu",
+      "studioTitle": "Laimu Studio",
+      "tagline": "라임 페럿 · 40파츠",
+      "featureHint": "복슬복슬한 꼬리와 동물귀, 바보털·옆머리 물리 흔들림, 눈 깜빡임·AIUEO 립싱크·별눈 지원",
+      "keywords": "Laimu laimu 페럿 라임 vtuber switch character"
+    }
+  }
+}
