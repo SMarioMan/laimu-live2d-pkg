@@ -12,11 +12,11 @@
   ],
   "eyeLCenter": [
     527.5,
-    329.5
+    329.3
   ],
   "eyeRCenter": [
     467,
-    329
+    328.8
   ],
   "mouthCenter": [
     497.5,
@@ -80,8 +80,8 @@
       "group": "body",
       "zIndex": 2,
       "pivot": [
-        428,
-        426
+        434,
+        434
       ],
       "meshCols": 10,
       "meshRows": 14,
@@ -102,8 +102,8 @@
       "group": "body",
       "zIndex": 3,
       "pivot": [
-        568,
-        426
+        561,
+        434
       ],
       "meshCols": 10,
       "meshRows": 14,
@@ -258,16 +258,16 @@
       "zIndex": 10,
       "pivot": [
         467,
-        329
+        328.8
       ],
       "meshCols": 8,
       "meshRows": 4,
       "src": "parts/eye_R_sclera.png",
       "bounds": {
         "x": 448,
-        "y": 319,
-        "w": 34,
-        "h": 22
+        "y": 318,
+        "w": 35,
+        "h": 23
       },
       "visible": true,
       "opacity": 1
@@ -280,7 +280,7 @@
       "zIndex": 11,
       "pivot": [
         527.5,
-        329.5
+        329.3
       ],
       "meshCols": 8,
       "meshRows": 4,
@@ -289,7 +289,7 @@
         "x": 512,
         "y": 319,
         "w": 35,
-        "h": 22
+        "h": 23
       },
       "visible": true,
       "opacity": 1
@@ -302,16 +302,16 @@
       "zIndex": 12,
       "pivot": [
         467,
-        329
+        328.8
       ],
       "meshCols": 6,
       "meshRows": 6,
       "src": "parts/eye_R_iris.png",
       "bounds": {
-        "x": 456,
-        "y": 318,
-        "w": 23,
-        "h": 23
+        "x": 454,
+        "y": 316,
+        "w": 27,
+        "h": 26
       },
       "visible": true,
       "opacity": 1,
@@ -325,16 +325,16 @@
       "zIndex": 13,
       "pivot": [
         527.5,
-        329.5
+        329.3
       ],
       "meshCols": 6,
       "meshRows": 6,
       "src": "parts/eye_L_iris.png",
       "bounds": {
-        "x": 516,
-        "y": 318,
-        "w": 24,
-        "h": 23
+        "x": 515,
+        "y": 317,
+        "w": 26,
+        "h": 25
       },
       "visible": true,
       "opacity": 1,
@@ -348,7 +348,7 @@
       "zIndex": 14,
       "pivot": [
         467,
-        329
+        328.8
       ],
       "meshCols": 4,
       "meshRows": 4,
@@ -371,14 +371,14 @@
       "zIndex": 15,
       "pivot": [
         527.5,
-        329.5
+        329.3
       ],
       "meshCols": 4,
       "meshRows": 4,
       "src": "parts/eye_L_highlight_sub.png",
       "bounds": {
         "x": 523,
-        "y": 332,
+        "y": 331,
         "w": 6,
         "h": 5
       },
@@ -394,7 +394,7 @@
       "zIndex": 16,
       "pivot": [
         467,
-        329
+        328.8
       ],
       "meshCols": 4,
       "meshRows": 4,
@@ -417,7 +417,7 @@
       "zIndex": 17,
       "pivot": [
         527.5,
-        329.5
+        329.3
       ],
       "meshCols": 4,
       "meshRows": 4,
@@ -440,7 +440,7 @@
       "zIndex": 18,
       "pivot": [
         467,
-        329
+        328.8
       ],
       "meshCols": 4,
       "meshRows": 4,
@@ -463,14 +463,14 @@
       "zIndex": 19,
       "pivot": [
         527.5,
-        329.5
+        329.3
       ],
       "meshCols": 4,
       "meshRows": 4,
       "src": "parts/eye_L_starry.png",
       "bounds": {
         "x": 515,
-        "y": 317,
+        "y": 316,
         "w": 27,
         "h": 27
       },
@@ -486,16 +486,16 @@
       "zIndex": 20,
       "pivot": [
         467,
-        329
+        328.8
       ],
       "meshCols": 6,
       "meshRows": 2,
       "src": "parts/eye_R_lashes_lower.png",
       "bounds": {
-        "x": 456,
-        "y": 337,
-        "w": 12,
-        "h": 5
+        "x": 455,
+        "y": 336,
+        "w": 22,
+        "h": 6
       },
       "visible": true,
       "opacity": 1
@@ -508,16 +508,16 @@
       "zIndex": 21,
       "pivot": [
         527.5,
-        329.5
+        329.3
       ],
       "meshCols": 6,
       "meshRows": 2,
       "src": "parts/eye_L_lashes_lower.png",
       "bounds": {
-        "x": 528,
-        "y": 337,
-        "w": 10,
-        "h": 5
+        "x": 532,
+        "y": 336,
+        "w": 8,
+        "h": 6
       },
       "visible": true,
       "opacity": 1
@@ -530,7 +530,7 @@
       "zIndex": 22,
       "pivot": [
         467,
-        329
+        328.8
       ],
       "meshCols": 8,
       "meshRows": 4,
@@ -539,7 +539,7 @@
         "x": 439,
         "y": 309,
         "w": 45,
-        "h": 32
+        "h": 26
       },
       "visible": true,
       "opacity": 1
@@ -552,7 +552,7 @@
       "zIndex": 23,
       "pivot": [
         527.5,
-        329.5
+        329.3
       ],
       "meshCols": 8,
       "meshRows": 4,
@@ -561,7 +561,7 @@
         "x": 511,
         "y": 309,
         "w": 45,
-        "h": 32
+        "h": 24
       },
       "visible": true,
       "opacity": 1
@@ -574,16 +574,16 @@
       "zIndex": 24,
       "pivot": [
         467,
-        329
+        328.8
       ],
       "meshCols": 6,
       "meshRows": 2,
       "src": "parts/eye_R_crease.png",
       "bounds": {
-        "x": 446,
+        "x": 447,
         "y": 310,
-        "w": 36,
-        "h": 10
+        "w": 34,
+        "h": 9
       },
       "visible": true,
       "opacity": 1
@@ -596,7 +596,7 @@
       "zIndex": 25,
       "pivot": [
         527.5,
-        329.5
+        329.3
       ],
       "meshCols": 6,
       "meshRows": 2,
@@ -618,7 +618,7 @@
       "zIndex": 26,
       "pivot": [
         467,
-        329
+        328.8
       ],
       "meshCols": 8,
       "meshRows": 4,
@@ -640,7 +640,7 @@
       "zIndex": 27,
       "pivot": [
         527.5,
-        329.5
+        329.3
       ],
       "meshCols": 8,
       "meshRows": 4,
