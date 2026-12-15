@@ -18,9 +18,11 @@
   },
   "render": {
     "collarTop": 0.2825,
+    "lashBend": true,
+    "mouthLine": true,
     "bangsShadow": {
       "alpha": 0.1,
-      "offsetY": 12
+      "offsetY": 6
     }
   },
   "license": "User-supplied reference (personal local pack)",
@@ -29,35 +31,35 @@
       "name": "Laimu · 粉色背带裤",
       "studioTitle": "Laimu · 背带裤 Studio",
       "tagline": "青柠雪貂 · 4K 43 件原生图层",
-      "featureHint": "粉色背带短裤与耳机、可摆动草莓挂饰、双马尾与胸部物理、小虎牙张嘴与 AIUEO 口型同步",
+      "featureHint": "粉色背带短裤与耳机、可摆动草莓挂饰、双马尾与胸部物理、普通闭眼/笑眼与 iPhone 完整口型追踪",
       "keywords": "Laimu laimu overalls headphones ferret lime 4k 背带裤 青柠 雪貂"
     },
     "zh-TW": {
       "name": "Laimu · 粉色吊帶褲",
       "studioTitle": "Laimu · 吊帶褲 Studio",
       "tagline": "青檸雪貂 · 4K 43 件原生圖層",
-      "featureHint": "粉色吊帶短褲與耳機、可擺動草莓掛飾、雙馬尾與胸部物理、小虎牙張嘴與 AIUEO 口型同步",
+      "featureHint": "粉色吊帶短褲與耳機、可擺動草莓掛飾、雙馬尾與胸部物理、普通閉眼/笑眼與 iPhone 完整口型追蹤",
       "keywords": "Laimu laimu overalls headphones ferret lime 4k 吊帶褲 青檸 雪貂"
     },
     "en": {
       "name": "Laimu · Pink Overalls",
       "studioTitle": "Laimu (Overalls) Studio",
       "tagline": "Lime Ferret · 4K 43-Part Rig",
-      "featureHint": "Pink overall shorts & headphones, swaying strawberry hip strap, 2D bust physics, independent twintails & ferret-fang mouth",
+      "featureHint": "Pink overall shorts & headphones, swaying strawberry strap, fuller bust physics, neutral & happy blinks, full ARKit 52 / VBridger mouth",
       "keywords": "Laimu laimu overalls headphones ferret lime 4k vtuber"
     },
     "ja": {
       "name": "Laimu · ピンクサロペット",
       "studioTitle": "Laimu (サロペット) Studio",
       "tagline": "ライムフェレット · 4K 43パーツ",
-      "featureHint": "ピンクサロペット＆ヘッドホン、揺れる苺ストラップ、ツインテール＆胸物理、八重歯スマイル対応",
+      "featureHint": "ピンクサロペット＆ヘッドホン、苺ストラップ・ツインテール・胸物理、通常/笑顔まばたき＆ARKit口トラッキング対応",
       "keywords": "Laimu laimu サロペット ヘッドホン フェレット 4k"
     },
     "ko": {
       "name": "Laimu · 핑크 멜빵",
       "studioTitle": "Laimu (멜빵) Studio",
       "tagline": "라임 페럿 · 4K 43파츠",
-      "featureHint": "핑크 멜빵 반바지·헤드폰, 딸기 스트랩·트윈테일·가슴 물리, 송곳니 미소 지원",
+      "featureHint": "핑크 멜빵·헤드폰, 딸기 스트랩·트윈테일·가슴 물리, 일반/미소 눈감기 & ARKit 52 입 트래킹 지원",
       "keywords": "Laimu laimu 멜빵 헤드폰 페럿 4k"
     }
   }

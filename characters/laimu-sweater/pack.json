@@ -18,9 +18,11 @@
   },
   "render": {
     "collarTop": 0.294,
+    "lashBend": true,
+    "mouthLine": true,
     "bangsShadow": {
       "alpha": 0.1,
-      "offsetY": 12
+      "offsetY": 6
     }
   },
   "license": "User-supplied reference (personal local pack)",
@@ -29,35 +31,35 @@
       "name": "Laimu · 露肩心形毛衣",
       "studioTitle": "Laimu · 居家毛衣 Studio",
       "tagline": "居家套装 · 4K 42 件原生图层",
-      "featureHint": "宽松露肩心形镂空针织衫、雪貂毛绒拖鞋、双马尾与胸部物理、小虎牙张嘴与 AIUEO 口型同步",
+      "featureHint": "宽松露肩心形镂空针织衫、雪貂毛绒拖鞋、双马尾与胸部物理、普通闭眼/笑眼与 iPhone 完整口型追踪",
       "keywords": "Laimu laimu sweater cozy slippers ferret lime 4k 毛衣 居家 拖鞋"
     },
     "zh-TW": {
       "name": "Laimu · 露肩愛心毛衣",
       "studioTitle": "Laimu · 居家毛衣 Studio",
       "tagline": "居家套裝 · 4K 42 件原生圖層",
-      "featureHint": "寬鬆露肩愛心鏤空針織衫、雪貂毛絨拖鞋、雙馬尾與胸部物理、小虎牙張嘴與 AIUEO 口型同步",
+      "featureHint": "寬鬆露肩愛心鏤空針織衫、雪貂毛絨拖鞋、雙馬尾與胸部物理、普通閉眼/笑眼與 iPhone 完整口型追蹤",
       "keywords": "Laimu laimu sweater cozy slippers ferret lime 4k 毛衣 居家 拖鞋"
     },
     "en": {
       "name": "Laimu · Cozy Sweater",
       "studioTitle": "Laimu (Cozy Sweater) Studio",
       "tagline": "Comfy Sweater & Ferret Slippers · 4K",
-      "featureHint": "Off-shoulder heart-cutout knit sweater, plush ferret house slippers, 2D bust physics, independent twintails & ferret-fang mouth",
+      "featureHint": "Off-shoulder heart-cutout knit sweater, plush ferret slippers, fuller bust physics, independent twintails & ARKit 52 mouth",
       "keywords": "Laimu laimu sweater cozy heart slippers ferret lime 4k vtuber"
     },
     "ja": {
       "name": "Laimu · ゆったりニット",
       "studioTitle": "Laimu (ニット) Studio",
       "tagline": "ルームウェア · 4K 42パーツ",
-      "featureHint": "オフショルハートニット＆フェレットスリッパ、ツインテール＆胸物理、八重歯スマイル対応",
+      "featureHint": "オフショルハートニット＆フェレットスリッパ、ツインテール＆胸物理、通常/笑顔まばたき対応",
       "keywords": "Laimu laimu ニット スリッパ フェレット 4k"
     },
     "ko": {
       "name": "Laimu · 코지 니트",
       "studioTitle": "Laimu (코지 니트) Studio",
       "tagline": "홈웨어 · 4K 42파츠",
-      "featureHint": "오프숄더 하트 니트·페럿 슬리퍼, 트윈테일·가슴 물리, 송곳니 미소 지원",
+      "featureHint": "오프숄더 하트 니트·페럿 슬리퍼, 트윈테일·가슴 물리, 일반/미소 눈감기 지원",
       "keywords": "Laimu laimu 니트 슬리퍼 페럿 4k"
     }
   }
