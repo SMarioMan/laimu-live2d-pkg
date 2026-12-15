@@ -17,9 +17,10 @@
     "badgeStyle": "portrait"
   },
   "render": {
+    "collarTop": 0.2825,
     "bangsShadow": {
       "alpha": 0.1,
-      "offsetY": 6
+      "offsetY": 12
     }
   },
   "license": "User-supplied reference (personal local pack)",
@@ -27,37 +28,37 @@
     "zh-CN": {
       "name": "Laimu",
       "studioTitle": "Laimu Studio",
-      "tagline": "青柠雪貂 · 40 件原生图层",
-      "featureHint": "白绿雪貂耳与蓬松长尾、呆毛与侧发物理摆动，支持眨眼、AIUEO口型同步与星星眼",
-      "keywords": "Laimu laimu ferret lime 青柠 雪貂 vtuber switch character"
+      "tagline": "青柠雪貂 · 4K 40 件原生图层",
+      "featureHint": "4K 高清白绿雪貂耳与蓬松长尾、小虎牙张嘴与呆毛摆动，支持眨眼与 AIUEO 口型同步",
+      "keywords": "Laimu laimu ferret lime 4k 青柠 雪貂 vtuber switch character"
     },
     "zh-TW": {
       "name": "Laimu",
       "studioTitle": "Laimu Studio",
-      "tagline": "青檸雪貂 · 40 件原生圖層",
-      "featureHint": "白綠雪貂耳與蓬鬆長尾、呆毛與側髮物理擺動，支援眨眼、AIUEO口型同步與星星眼",
-      "keywords": "Laimu laimu ferret lime 青檸 雪貂 vtuber switch character"
+      "tagline": "青檸雪貂 · 4K 40 件原生圖層",
+      "featureHint": "4K 高清白綠雪貂耳與蓬鬆長尾、小虎牙張嘴與呆毛擺動，支援眨眼與 AIUEO 口型同步",
+      "keywords": "Laimu laimu ferret lime 4k 青檸 雪貂 vtuber switch character"
     },
     "en": {
       "name": "Laimu",
       "studioTitle": "Laimu Studio",
-      "tagline": "Lime Ferret · 40 Native RGBA Parts",
-      "featureHint": "Fluffy ferret tail, bouncy ears & ahoge, layered hair physics, blinking, AIUEO lip sync and starry eyes",
-      "keywords": "Laimu laimu ferret lime vtuber switch character"
+      "tagline": "Lime Ferret · 4K 40-Part Rig",
+      "featureHint": "4K-crisp ferret ears & tail, dainty ferret-fang mouth, unbroken lashes, blinking, AIUEO lip sync and starry eyes",
+      "keywords": "Laimu laimu ferret lime 4k vtuber switch character"
     },
     "ja": {
       "name": "Laimu",
       "studioTitle": "Laimu Studio",
-      "tagline": "ライムフェレット · 40パーツ",
-      "featureHint": "ふわふわ尻尾と獣耳、アホ毛・サイド髪の揺れ、まばたき・AIUEOリップシンク・星目に対応",
-      "keywords": "Laimu laimu フェレット ライム vtuber switch character"
+      "tagline": "ライムフェレット · 4K 40パーツ",
+      "featureHint": "4K高精細の獣耳・尻尾・八重歯スマイル、まばたき・AIUEOリップシンク・星目に対応",
+      "keywords": "Laimu laimu フェレット ライム 4k vtuber switch character"
     },
     "ko": {
       "name": "Laimu",
       "studioTitle": "Laimu Studio",
-      "tagline": "라임 페럿 · 40파츠",
-      "featureHint": "복슬복슬한 꼬리와 동물귀, 바보털·옆머리 물리 흔들림, 눈 깜빡임·AIUEO 립싱크·별눈 지원",
-      "keywords": "Laimu laimu 페럿 라임 vtuber switch character"
+      "tagline": "라임 페럿 · 4K 40파츠",
+      "featureHint": "4K 고해상도 동물귀·꼬리·송곳니 미소, 눈 깜빡임·AIUEO 립싱크·별눈 지원",
+      "keywords": "Laimu laimu 페럿 라임 4k vtuber switch character"
     }
   }
 }
