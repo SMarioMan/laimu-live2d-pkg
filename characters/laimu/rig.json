@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "laimu-nb3-4k-native-rgba",
-  "version": "3.1.0",
+  "version": "3.2.0",
   "headPivot": [
     498,
     376.53
@@ -25,17 +25,17 @@
   "bust": {
     "left": [
       538,
-      512
+      484
     ],
     "right": [
       458,
-      512
+      484
     ],
     "radius": [
-      60,
-      58
+      64,
+      66
     ],
-    "amount": 0.85
+    "amount": 0.9
   },
   "canvasWidth": 996,
   "canvasHeight": 1328,
@@ -120,9 +120,9 @@
       "meshRows": 14,
       "src": "parts/back_hair.png",
       "bounds": {
-        "x": 395.98,
+        "x": 386.47,
         "y": 191.51,
-        "w": 203.18,
+        "w": 222.63,
         "h": 205.34
       },
       "visible": true,
@@ -142,10 +142,10 @@
       "meshRows": 14,
       "src": "parts/arm_R.png",
       "bounds": {
-        "x": 297.85,
-        "y": 406.35,
-        "w": 144.82,
-        "h": 389.06
+        "x": 298.28,
+        "y": 400.73,
+        "w": 163.41,
+        "h": 394.68
       },
       "visible": true,
       "opacity": 1
@@ -164,10 +164,10 @@
       "meshRows": 14,
       "src": "parts/arm_L.png",
       "bounds": {
-        "x": 552.47,
-        "y": 406.35,
-        "w": 144.39,
-        "h": 394.68
+        "x": 534.31,
+        "y": 400.73,
+        "w": 162.54,
+        "h": 399.87
       },
       "visible": true,
       "opacity": 1
@@ -569,10 +569,10 @@
       "meshRows": 2,
       "src": "parts/eye_R_lashes_lower.png",
       "bounds": {
-        "x": 450.45,
-        "y": 325.08,
-        "w": 26.8,
-        "h": 3.89
+        "x": 447.85,
+        "y": 323.79,
+        "w": 31.99,
+        "h": 9.94
       },
       "visible": true,
       "opacity": 1
@@ -591,10 +591,10 @@
       "meshRows": 2,
       "src": "parts/eye_L_lashes_lower.png",
       "bounds": {
-        "x": 517.89,
-        "y": 325.08,
-        "w": 27.23,
-        "h": 3.89
+        "x": 515.29,
+        "y": 323.79,
+        "w": 32.42,
+        "h": 9.94
       },
       "visible": true,
       "opacity": 1
@@ -923,10 +923,10 @@
       "meshRows": 14,
       "src": "parts/hair_side_R.png",
       "bounds": {
-        "x": 389.93,
-        "y": 247.7,
-        "w": 81.27,
-        "h": 143.09
+        "x": 408.52,
+        "y": 212.69,
+        "w": 60.52,
+        "h": 162.97
       },
       "visible": true,
       "opacity": 1
@@ -945,10 +945,10 @@
       "meshRows": 14,
       "src": "parts/hair_side_L.png",
       "bounds": {
-        "x": 523.94,
-        "y": 252.03,
-        "w": 81.7,
-        "h": 138.77
+        "x": 526.53,
+        "y": 213.12,
+        "w": 60.09,
+        "h": 162.11
       },
       "visible": true,
       "opacity": 1
