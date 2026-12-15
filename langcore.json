@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "name": {
-    "zh-CN": "Laimu 全套居家服装与发型 4K Live2D 角色包（4 款）",
-    "zh-TW": "Laimu 全套居家服裝與髮型 4K Live2D 角色包（4 款）",
-    "en": "Laimu Comfy Wardrobe & Hairstyles 4K Live2D Pack (4 Variants)",
-    "ja": "Laimu ルームウェア＆ヘアスタイル 4K Live2D パック（全4種）",
-    "ko": "Laimu 컴피 옷장 & 헤어 4K Live2D 팩 (4종)"
+    "zh-CN": "Laimu 全套服装×发型 4K Live2D 角色包（6 种组合）",
+    "zh-TW": "Laimu 全套服裝×髮型 4K Live2D 角色包（6 種組合）",
+    "en": "Laimu Complete Wardrobe × Hairstyles 4K Live2D Pack (6 Combos)",
+    "ja": "Laimu 全衣装×ヘアスタイル 4K Live2D パック（全6組合せ）",
+    "ko": "Laimu 전체 의상×헤어 4K Live2D 팩 (6종 조합)"
   },
-  "description": "4K-textured Live2D wardrobe pack for Laimu on 996x1328 full-amplitude logical coordinates: Pink Overalls, Cozy Heart Sweater + Ferret Slippers, Ferret Raglan Tee, and Short Fluffy Bob hairstyle. Features lashBend (neutral + happy blinks), mouthLine seamless transitions, fuller 2D bust physics, independent twintails, and full iPhone ARKit 52 / VBridger mouth tracking.",
+  "description": "All 6 combinations of Laimu comfy outfits (Pink Overalls, Cozy Sweater, Ferret Raglan Tee) x hairstyles (Twintails, Short Bob) with 4K textures on 996x1328 full-amplitude coordinates, zero hair doubling, solid ball-and-socket arm shoulders, gap-free lower lids, neutral+happy blinks, fuller bust physics, and full iPhone ARKit 52 / VBridger mouth tracking.",
   "author": "SMarioMan (Reference illustration & design by yenkoes)",
   "license": "Personal / Non-Commercial (original character design by yenkoes)",
   "characters": [
@@ -16,16 +16,24 @@
       "pack": "characters/laimu/pack.json"
     },
     {
+      "id": "laimu-overalls-bob",
+      "pack": "characters/laimu-overalls-bob/pack.json"
+    },
+    {
       "id": "laimu-sweater",
       "pack": "characters/laimu-sweater/pack.json"
+    },
+    {
+      "id": "laimu-sweater-bob",
+      "pack": "characters/laimu-sweater-bob/pack.json"
     },
     {
       "id": "laimu-raglan",
       "pack": "characters/laimu-raglan/pack.json"
     },
     {
-      "id": "laimu-shortbob",
-      "pack": "characters/laimu-shortbob/pack.json"
+      "id": "laimu-raglan-bob",
+      "pack": "characters/laimu-raglan-bob/pack.json"
     }
   ]
 }

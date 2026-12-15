@@ -1,4 +1,4 @@
-# Laimu Character Pack (laimu-shortbob)
+# Laimu Character Pack (laimu-raglan-bob)
 
 - **Character**: Laimu
 - **Original Reference Illustration & Design**: yenkoes

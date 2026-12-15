@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "modelName": "laimu-shortbob-nb3-4k-native-rgba",
-  "version": "3.2.0",
+  "modelName": "laimu-sweater-bob-nb3-4k-native-rgba",
+  "version": "3.3.0",
   "headPivot": [
     498,
     376.53
@@ -25,17 +25,17 @@
   "bust": {
     "left": [
       538,
-      484
+      486
     ],
     "right": [
       458,
-      484
+      486
     ],
     "radius": [
-      64,
-      66
+      66,
+      68
     ],
-    "amount": 0.9
+    "amount": 0.95
   },
   "canvasWidth": 996,
   "canvasHeight": 1328,
@@ -98,10 +98,10 @@
       "meshRows": 14,
       "src": "parts/arm_R.png",
       "bounds": {
-        "x": 307.36,
-        "y": 401.6,
-        "w": 158.22,
-        "h": 393.82
+        "x": 298.28,
+        "y": 400.73,
+        "w": 178.97,
+        "h": 394.68
       },
       "visible": true,
       "opacity": 1
@@ -120,10 +120,10 @@
       "meshRows": 14,
       "src": "parts/arm_L.png",
       "bounds": {
-        "x": 529.99,
-        "y": 401.6,
-        "w": 156.49,
-        "h": 399.01
+        "x": 519.18,
+        "y": 400.73,
+        "w": 177.67,
+        "h": 399.87
       },
       "visible": true,
       "opacity": 1
@@ -142,10 +142,10 @@
       "meshRows": 36,
       "src": "parts/body_inner.png",
       "bounds": {
-        "x": 384.74,
+        "x": 370.91,
         "y": 353.61,
-        "w": 222.63,
-        "h": 917.76
+        "w": 243.38,
+        "h": 921.21
       },
       "visible": true,
       "opacity": 1
@@ -901,10 +901,10 @@
       "meshRows": 12,
       "src": "parts/hair_bangs.png",
       "bounds": {
-        "x": 408.52,
+        "x": 413.7,
         "y": 196.69,
-        "w": 178.1,
-        "h": 160.38
+        "w": 172.92,
+        "h": 134.88
       },
       "visible": true,
       "opacity": 1

@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "laimu-sweater-nb3-4k-native-rgba",
-  "version": "3.2.0",
+  "version": "3.3.0",
   "headPivot": [
     498,
     376.53
@@ -77,9 +77,9 @@
       "src": "parts/twintail_R.png",
       "bounds": {
         "x": 313.41,
-        "y": 380.85,
-        "w": 185.45,
-        "h": 312.98
+        "y": 329.41,
+        "w": 146.98,
+        "h": 364.42
       },
       "visible": true,
       "opacity": 1
@@ -98,10 +98,10 @@
       "meshRows": 16,
       "src": "parts/twintail_L.png",
       "bounds": {
-        "x": 497.14,
-        "y": 380.85,
-        "w": 185.02,
-        "h": 312.98
+        "x": 535.18,
+        "y": 329.41,
+        "w": 146.98,
+        "h": 364.42
       },
       "visible": true,
       "opacity": 1
@@ -120,10 +120,10 @@
       "meshRows": 14,
       "src": "parts/back_hair.png",
       "bounds": {
-        "x": 386.47,
+        "x": 386.9,
         "y": 191.51,
-        "w": 222.63,
-        "h": 205.34
+        "w": 222.2,
+        "h": 208.36
       },
       "visible": true,
       "opacity": 1
@@ -144,7 +144,7 @@
       "bounds": {
         "x": 298.28,
         "y": 400.73,
-        "w": 163.41,
+        "w": 178.97,
         "h": 394.68
       },
       "visible": true,
@@ -164,9 +164,9 @@
       "meshRows": 14,
       "src": "parts/arm_L.png",
       "bounds": {
-        "x": 534.31,
+        "x": 519.18,
         "y": 400.73,
-        "w": 162.54,
+        "w": 177.67,
         "h": 399.87
       },
       "visible": true,
@@ -945,10 +945,10 @@
       "meshRows": 12,
       "src": "parts/hair_bangs.png",
       "bounds": {
-        "x": 408.52,
+        "x": 413.7,
         "y": 196.69,
-        "w": 178.1,
-        "h": 160.38
+        "w": 172.92,
+        "h": 134.88
       },
       "visible": true,
       "opacity": 1

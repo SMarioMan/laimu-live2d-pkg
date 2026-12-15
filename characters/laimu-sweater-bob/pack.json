@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "laimu-sweater-bob",
+  "creator": {
+    "name": "yenkoes (Reference Design)",
+    "url": "https://github.com/Misakago/langcore-live2d-studio"
+  },
+  "order": 23,
+  "accent": "#97C459",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "collarTop": 0.294,
+    "lashBend": true,
+    "mouthLine": true,
+    "bangsShadow": {
+      "alpha": 0.1,
+      "offsetY": 6
+    }
+  },
+  "license": "User-supplied reference (personal local pack)",
+  "i18n": {
+    "zh-CN": {
+      "name": "Laimu · 露肩心形毛衣 (短波波头)",
+      "studioTitle": "Laimu · 露肩心形毛衣 Studio",
+      "tagline": "4K 完整物理 · 短波波头",
+      "featureHint": "露肩心形毛衣搭配短波波头，无重影分层头发、完整胸部物理、普通/笑眼闭眼与 iPhone ARKit 52 口型追踪",
+      "keywords": "Laimu laimu sweater Short Bob 短波波头 4k vtuber"
+    },
+    "zh-TW": {
+      "name": "Laimu · 露肩愛心毛衣 (短波波頭)",
+      "studioTitle": "Laimu · 露肩愛心毛衣 Studio",
+      "tagline": "4K 完整物理 · 短波波頭",
+      "featureHint": "露肩愛心毛衣搭配短波波頭，無重影分層頭髮、完整胸部物理、普通/笑眼閉眼與 iPhone ARKit 52 口型追蹤",
+      "keywords": "Laimu laimu sweater Short Bob 短波波頭 4k vtuber"
+    },
+    "en": {
+      "name": "Laimu · Cozy Sweater (Short Bob)",
+      "studioTitle": "Laimu (Cozy Sweater · Short Bob) Studio",
+      "tagline": "4K Full Physics · Short Bob",
+      "featureHint": "Cozy Sweater with Short Bob: clean non-duplicated hair, gap-free arms, fuller bust physics, neutral & happy blinks, full ARKit 52 mouth",
+      "keywords": "Laimu laimu sweater short bob ferret lime 4k vtuber"
+    },
+    "ja": {
+      "name": "Laimu · ゆったりニット (ショートボブ)",
+      "studioTitle": "Laimu (ゆったりニット) Studio",
+      "tagline": "4K フル物理 · ショートボブ",
+      "featureHint": "ゆったりニット＋ショートボブ、胸物理・通常/笑顔まばたき・ARKit 52口トラッキング対応",
+      "keywords": "Laimu laimu sweater ショートボブ 4k"
+    },
+    "ko": {
+      "name": "Laimu · 코지 니트 (숏 보브)",
+      "studioTitle": "Laimu (코지 니트) Studio",
+      "tagline": "4K 풀 물리 · 숏 보브",
+      "featureHint": "코지 니트 + 숏 보브, 가슴 물리·일반/미소 눈감기·ARKit 52 입 트래킹 지원",
+      "keywords": "Laimu laimu sweater 숏 보브 4k"
+    }
+  }
+}
