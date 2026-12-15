@@ -40,10 +40,10 @@
       "meshRows": 16,
       "src": "parts/whale_tail.png",
       "bounds": {
-        "x": 1024,
-        "y": 1386,
-        "w": 338,
-        "h": 989
+        "x": 1025,
+        "y": 1378,
+        "w": 336,
+        "h": 904
       },
       "visible": true,
       "opacity": 1
@@ -63,9 +63,9 @@
       "src": "parts/back_hair.png",
       "bounds": {
         "x": 725,
-        "y": 442,
-        "w": 854,
-        "h": 1163
+        "y": 443,
+        "w": 853,
+        "h": 1162
       },
       "visible": true,
       "opacity": 1
@@ -85,9 +85,9 @@
       "src": "parts/arm_R.png",
       "bounds": {
         "x": 689,
-        "y": 939,
-        "w": 336,
-        "h": 901
+        "y": 940,
+        "w": 335,
+        "h": 900
       },
       "visible": true,
       "opacity": 1
@@ -106,9 +106,9 @@
       "meshRows": 14,
       "src": "parts/arm_L.png",
       "bounds": {
-        "x": 1277,
+        "x": 1278,
         "y": 940,
-        "w": 335,
+        "w": 334,
         "h": 913
       },
       "visible": true,
@@ -128,10 +128,10 @@
       "meshRows": 36,
       "src": "parts/body_inner.png",
       "bounds": {
-        "x": 892,
-        "y": 828,
-        "w": 509,
-        "h": 2125
+        "x": 893,
+        "y": 818,
+        "w": 507,
+        "h": 2134
       },
       "visible": true,
       "opacity": 1
