@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "laimu-raglan",
+  "creator": {
+    "name": "yenkoes (Reference Design)",
+    "url": "https://github.com/Misakago/langcore-live2d-studio"
+  },
+  "order": 22,
+  "accent": "#7FB069",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "collarTop": 0.292,
+    "bangsShadow": {
+      "alpha": 0.1,
+      "offsetY": 12
+    }
+  },
+  "license": "User-supplied reference (personal local pack)",
+  "i18n": {
+    "zh-CN": {
+      "name": "Laimu · 雪貂插肩T恤",
+      "studioTitle": "Laimu · 插肩T恤 Studio",
+      "tagline": "休闲T恤 · 4K 42 件原生图层",
+      "featureHint": "宽松绿白雪貂印花插肩T恤、条纹与波点鸳鸯袜、双马尾与胸部物理、小虎牙张嘴与 AIUEO 口型同步",
+      "keywords": "Laimu laimu raglan tee tshirt socks ferret lime 4k T恤 休闲"
+    },
+    "zh-TW": {
+      "name": "Laimu · 雪貂插肩T恤",
+      "studioTitle": "Laimu · 插肩T恤 Studio",
+      "tagline": "休閒T恤 · 4K 42 件原生圖層",
+      "featureHint": "寬鬆綠白雪貂印花插肩T恤、條紋與波點鴛鴦襪、雙馬尾與胸部物理、小虎牙張嘴與 AIUEO 口型同步",
+      "keywords": "Laimu laimu raglan tee tshirt socks ferret lime 4k T恤 休閒"
+    },
+    "en": {
+      "name": "Laimu · Ferret Raglan Tee",
+      "studioTitle": "Laimu (Raglan Tee) Studio",
+      "tagline": "Comfy Raglan Tee & Socks · 4K",
+      "featureHint": "Oversized sage-and-white ferret graphic raglan tee, mismatched striped & polka-dot socks, 2D bust physics & independent twintails",
+      "keywords": "Laimu laimu raglan tee tshirt comfy socks ferret lime 4k vtuber"
+    },
+    "ja": {
+      "name": "Laimu · ラグランTシャツ",
+      "studioTitle": "Laimu (ラグランT) Studio",
+      "tagline": "カジュアルT · 4K 42パーツ",
+      "featureHint": "フェレット柄ラグランT＆アシンメトリーソックス、ツインテール＆胸物理、八重歯スマイル対応",
+      "keywords": "Laimu laimu ラグラン Tシャツ フェレット 4k"
+    },
+    "ko": {
+      "name": "Laimu · 래글런 티셔츠",
+      "studioTitle": "Laimu (래글런 티) Studio",
+      "tagline": "캐주얼 티 · 4K 42파츠",
+      "featureHint": "페럿 그래픽 래글런 티·짝짝이 양말, 트윈테일·가슴 물리, 송곳니 미소 지원",
+      "keywords": "Laimu laimu 래글런 티셔츠 페럿 4k"
+    }
+  }
+}

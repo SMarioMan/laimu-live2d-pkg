@@ -1,19 +1,27 @@
 {
   "schema": 1,
   "name": {
-    "zh-CN": "Laimu Live2D 角色包",
-    "zh-TW": "Laimu Live2D 角色包",
-    "en": "Laimu Live2D Character Pack",
-    "ja": "Laimu Live2D キャラクターパック",
-    "ko": "Laimu Live2D 캐릭터 팩"
+    "zh-CN": "Laimu 全套居家服装 4K Live2D 角色包（3 套）",
+    "zh-TW": "Laimu 全套居家服裝 4K Live2D 角色包（3 套）",
+    "en": "Laimu Comfy Wardrobe 4K Live2D Pack (3 Outfits)",
+    "ja": "Laimu ルームウェア 4K Live2D パック（全3衣装）",
+    "ko": "Laimu 컴피 옷장 4K Live2D 팩 (3벌)"
   },
-  "description": "40-part native RGBA Live2D character pack for Laimu, ready to load in LangCore Live2D Studio via ?pkg=SMarioMan/laimu-live2d-pkg.",
+  "description": "Full 4K-class (2304x3072) Live2D wardrobe pack for Laimu featuring all 3 comfy outfits from yenkoes reference sheet (Pink Overalls, Cozy Heart Sweater + Ferret Slippers, Ferret Raglan Tee) with 2D bust physics, independent twintails, and cloth sway.",
   "author": "SMarioMan (Reference illustration & design by yenkoes)",
   "license": "Personal / Non-Commercial (original character design by yenkoes)",
   "characters": [
     {
       "id": "laimu",
       "pack": "characters/laimu/pack.json"
+    },
+    {
+      "id": "laimu-sweater",
+      "pack": "characters/laimu-sweater/pack.json"
+    },
+    {
+      "id": "laimu-raglan",
+      "pack": "characters/laimu-raglan/pack.json"
     }
   ]
 }

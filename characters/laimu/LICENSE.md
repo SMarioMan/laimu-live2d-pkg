@@ -1,4 +1,4 @@
-# Laimu Character Pack
+# Laimu Character Pack (laimu)
 
 - **Character**: Laimu
 - **Original Reference Illustration & Design**: yenkoes

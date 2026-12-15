@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "laimu-nb3-4k-native-rgba",
-  "version": "2.2.0",
+  "version": "3.0.0",
   "headPivot": [
     1152,
     871
