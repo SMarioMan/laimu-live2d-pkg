@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "laimu-nb3-4k-native-rgba",
-  "version": "3.5.2",
+  "version": "3.5.3",
   "headPivot": [
     498,
     376.53
@@ -173,7 +173,7 @@
       "opacity": 1
     },
     {
-      "id": "strap_back_R",
+      "id": "hip_strap_back_R",
       "name": "Strawberry Hip Strap (Back)",
       "nameZh": "草莓腰带挂饰(后)",
       "group": "accessory",
@@ -184,12 +184,12 @@
       ],
       "meshCols": 6,
       "meshRows": 10,
-      "src": "parts/strap_back_R.png",
+      "src": "parts/hip_strap_back_R.png",
       "bounds": {
-        "x": 386.04,
-        "y": 700.74,
-        "w": 62.68,
-        "h": 62.25
+        "x": 386.47,
+        "y": 719.77,
+        "w": 25.94,
+        "h": 43.23
       },
       "visible": true,
       "opacity": 1
@@ -240,7 +240,7 @@
       "clipBy": "body_inner"
     },
     {
-      "id": "strap_R",
+      "id": "hip_strap_R",
       "name": "Strawberry Hip Strap",
       "nameZh": "草莓腰带挂饰",
       "group": "accessory",
@@ -251,12 +251,12 @@
       ],
       "meshCols": 6,
       "meshRows": 14,
-      "src": "parts/strap_R.png",
+      "src": "parts/hip_strap_R.png",
       "bounds": {
         "x": 386.04,
         "y": 602.18,
         "w": 79.54,
-        "h": 165.57
+        "h": 165.14
       },
       "visible": true,
       "opacity": 1
