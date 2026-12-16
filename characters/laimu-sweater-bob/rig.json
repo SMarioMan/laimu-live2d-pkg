@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "laimu-sweater-bob-nb3-4k-native-rgba",
-  "version": "3.5.3",
+  "version": "3.6.0",
   "headPivot": [
     498,
     376.53
@@ -98,10 +98,10 @@
       "meshRows": 14,
       "src": "parts/arm_R.png",
       "bounds": {
-        "x": 298.28,
-        "y": 400.73,
-        "w": 178.97,
-        "h": 394.68
+        "x": 297.85,
+        "y": 408.52,
+        "w": 165.57,
+        "h": 386.9
       },
       "visible": true,
       "opacity": 1
@@ -120,10 +120,10 @@
       "meshRows": 14,
       "src": "parts/arm_L.png",
       "bounds": {
-        "x": 519.18,
-        "y": 400.73,
-        "w": 177.67,
-        "h": 399.87
+        "x": 532.58,
+        "y": 408.52,
+        "w": 164.27,
+        "h": 392.52
       },
       "visible": true,
       "opacity": 1
@@ -144,7 +144,7 @@
       "bounds": {
         "x": 370.91,
         "y": 326.38,
-        "w": 242.52,
+        "w": 242.95,
         "h": 948.02
       },
       "visible": true,

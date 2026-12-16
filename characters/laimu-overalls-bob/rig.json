@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "laimu-overalls-bob-nb3-4k-native-rgba",
-  "version": "3.5.3",
+  "version": "3.6.0",
   "headPivot": [
     498,
     376.53
@@ -98,10 +98,10 @@
       "meshRows": 14,
       "src": "parts/arm_R.png",
       "bounds": {
-        "x": 298.28,
-        "y": 400.73,
-        "w": 178.97,
-        "h": 394.68
+        "x": 297.85,
+        "y": 405.92,
+        "w": 163.84,
+        "h": 389.49
       },
       "visible": true,
       "opacity": 1
@@ -120,10 +120,10 @@
       "meshRows": 14,
       "src": "parts/arm_L.png",
       "bounds": {
-        "x": 519.18,
-        "y": 400.73,
-        "w": 177.67,
-        "h": 399.87
+        "x": 535.18,
+        "y": 405.92,
+        "w": 161.68,
+        "h": 395.11
       },
       "visible": true,
       "opacity": 1
