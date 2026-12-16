@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "laimu-overalls-bob-nb3-4k-native-rgba",
-  "version": "3.5.1",
+  "version": "3.5.2",
   "headPivot": [
     498,
     376.53
@@ -167,7 +167,7 @@
         "x": 389.93,
         "y": 326.38,
         "w": 215.28,
-        "h": 949.74
+        "h": 949.31
       },
       "visible": true,
       "opacity": 1

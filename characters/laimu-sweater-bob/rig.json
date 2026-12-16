@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "laimu-sweater-bob-nb3-4k-native-rgba",
-  "version": "3.5.1",
+  "version": "3.5.2",
   "headPivot": [
     498,
     376.53
@@ -144,8 +144,8 @@
       "bounds": {
         "x": 370.91,
         "y": 326.38,
-        "w": 243.38,
-        "h": 948.45
+        "w": 242.52,
+        "h": 948.02
       },
       "visible": true,
       "opacity": 1
